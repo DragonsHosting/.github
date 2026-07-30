@@ -2,8 +2,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/License-GNU-blue.svg?style=for-the-badge">
-  <img src="https://img.shields.io/github/stars/dragonshosting?style=for-the-badge&color=yellow">
-  <img src="https://img.shields.io/github/forks/dragonshosting?style=for-the-badge&color=green">
+  <img src="https://img.shields.io/badge/Status-Active-brightgreen.svg?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Version-1.0-orange.svg?style=for-the-badge">
 </p>
 
 <p align="center">
