@@ -1,81 +1,73 @@
-<p align="center"><img src="https://discord.com/api/guilds/1487117401261871295/widget.png?style=shield"></p>
+<p align="center">
+  <img src="./assets/dragonshosting-network-logo.png" width="140" alt="DragonsHosting logo">
+</p>
+
+<h1 align="center">DragonsHosting</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/License-GNU-blue.svg?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Status-Active-brightgreen.svg?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Version-1.0-orange.svg?style=for-the-badge">
+  Professionele hosting provider voor Discord bots, Minecraft servers en game-server tooling.
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/dragonshosting" target="_blank">
-    <img src="https://img.shields.io/badge/Join%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white">
+  <a href="https://feather.dragonshosting.nl">
+    <img src="https://img.shields.io/badge/Feather%20Panel-online-32cd32?style=for-the-badge&logo=serverfault&logoColor=white" alt="Feather Panel">
   </a>
-  <a href="https://feather.dragonshosting.nl" target="_blank">
-    <img src="https://img.shields.io/badge/Feather%20Panel-4A90E2?style=for-the-badge&logo=readme&logoColor=white">
+  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
+    <img src="https://img.shields.io/github/last-commit/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=last%20commit" alt="Last commit">
   </a>
-  <a href="https://www.dragonshosting.nl" target="_blank">
-    <img src="https://img.shields.io/badge/Visit%20Website-FF6B6B?style=for-the-badge&logo=globe&logoColor=white">
+  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
+    <img src="https://img.shields.io/github/languages/top/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge" alt="Top language">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
+    <img src="https://img.shields.io/badge/Discord%20Bot-source-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord bot source">
+  </a>
+  <a href="https://github.com/DragonsHosting">
+    <img src="https://img.shields.io/badge/GitHub-DragonsHosting-181717?style=for-the-badge&logo=github" alt="GitHub organization">
+  </a>
+  <a href="mailto:hostingdragons@gmail.com">
+    <img src="https://img.shields.io/badge/Contact-email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email DragonsHosting">
   </a>
 </p>
 
 ---
 
-# 🚀 Welcome to DragonsHosting
+## 🚀 Over DragonsHosting
 
-**DragonsHosting** is a dedicated hosting and open-source project development group focused on delivering powerful, reliable solutions for the community. We specialize in game server hosting and innovative software projects.
+**DragonsHosting** bouwt en beheert hosting-oplossingen voor gaming communities. De focus ligt op betrouwbare serverhosting, Discord automation, support tooling en beheerpanelen die praktisch inzetbaar zijn voor community servers.
 
-## 📦 Our Projects
+## 📦 Projecten
 
-- **[FeatherPanel](https://github.com/DragonsHosting/FeatherPanel)** - A powerful game server management solution
-- **[Hosting Services](https://www.dragonshosting.nl)** - Premium game server hosting
-- More awesome projects coming soon...
+| Project | Type | Status |
+| --- | --- | --- |
+| [dragonshosting-bot-fix](https://github.com/DragonsHosting/dragonshosting-bot-fix) | Discord support/security bot | Actief |
+| [dragonshosting-hide-and-seek](https://github.com/DragonsHosting/dragonshosting-hide-and-seek) | Minecraft plugin | Beschikbaar |
+| [dragonshosting-lobby-bridge](https://github.com/DragonsHosting/dragonshosting-lobby-bridge) | Minecraft lobby bridge | Beschikbaar |
+| [dragonshosting-hide-disguise-names](https://github.com/DragonsHosting/dragonshosting-hide-disguise-names) | Minecraft utility plugin | Beschikbaar |
 
-## 🎯 Quick Links
+## 🧰 Waar we aan werken
 
-| 🎮 Feather Panel | 💬 Discord | 🌐 Website |
-|:---:|:---:|:---:|
-| [Access Panel](https://feather.dragonshosting.nl) | [Join Community](https://discord.gg/dragonshosting) | [dragonshosting.nl](https://www.dragonshosting.nl) |
-| Game server management & control | Get support & chat with us | Learn more about our services |
+- Discord bots voor tickets, moderation, security en transcript logging
+- Minecraft server plugins en community tooling
+- FiveM/game-server configuratie en deployment
+- Hosting automation, backups en panel-integraties
 
----
+## 🔗 Snelle links
 
-## 🌟 Why DragonsHosting?
+| Feather Panel | GitHub | Contact |
+| :---: | :---: | :---: |
+| [feather.dragonshosting.nl](https://feather.dragonshosting.nl) | [github.com/DragonsHosting](https://github.com/DragonsHosting) | [hostingdragons@gmail.com](mailto:hostingdragons@gmail.com) |
 
-✨ **Reliable Hosting** - Enterprise-grade infrastructure  
-🔒 **Secure** - Built with security best practices  
-⚡ **Performance** - Optimized for speed and reliability  
-🤝 **Community Driven** - Built with and for the community  
-🎮 **Gaming Focused** - Specialized in game server hosting  
-
----
-
-## 🤝 Contributing
-
-We welcome contributions from developers of all skill levels! Check out our contributing guidelines and join us in building amazing projects.
-
-- 🐛 Found a bug? [Report it](https://github.com/DragonsHosting/FeatherPanel/issues)
-- 💡 Have an idea? [Start a discussion](https://discord.gg/dragonshosting)
-- 📝 Want to contribute? [Submit a PR](https://github.com/DragonsHosting/FeatherPanel/pulls)
-
----
-
-## 📄 License
-
-All DragonsHosting projects are open-source software licensed under the GNU License.
-
----
+## 📊 GitHub status
 
 <p align="center">
-  <strong>Made with ❤️ by the DragonsHosting Team</strong>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DragonsHosting&repo=dragonshosting-bot-fix&theme=github_dark&hide_border=true" alt="Pinned repository card for dragonshosting-bot-fix">
 </p>
 
-<p align="center">
-  <a href="https://feather.dragonshosting.nl">Feather Panel</a> • 
-  <a href="https://discord.gg/dragonshosting">Discord</a> • 
-  <a href="https://github.com/DragonsHosting">GitHub</a> • 
-  <a href="https://www.dragonshosting.nl">Website</a>
-</p>
+---
 
 <p align="center">
-  <em>Copyright © DragonsHosting 2021-2026. All rights reserved.</em>
+  <strong>Built for gaming communities by DragonsHosting.</strong>
 </p>
