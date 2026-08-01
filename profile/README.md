@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="./assets/dragonshosting-network-logo.png" width="140" alt="DragonsHosting logo">
+  <img src="./assets/dragonshosting-banner.png" alt="DragonsHosting banner">
 </p>
 
 <h1 align="center">DragonsHosting</h1>
 
 <p align="center">
-  Professionele hosting provider voor Discord bots, Minecraft servers en game-server tooling.
+  Professionele hosting, Discord automation en game-server tooling voor gaming communities.
 </p>
 
 <p align="center">
-  <a href="https://feather.dragonshosting.nl">
-    <img src="https://img.shields.io/badge/Feather%20Panel-online-32cd32?style=for-the-badge&logo=serverfault&logoColor=white" alt="Feather Panel">
+  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
+    <img src="https://img.shields.io/badge/DragonsHosting%20Bot-active-32cd32?style=for-the-badge&logo=discord&logoColor=white" alt="DragonsHosting Bot">
   </a>
   <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
-    <img src="https://img.shields.io/github/last-commit/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=last%20commit" alt="Last commit">
+    <img src="https://img.shields.io/github/last-commit/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=last%20update" alt="Last update">
   </a>
   <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
     <img src="https://img.shields.io/github/languages/top/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge" alt="Top language">
@@ -21,53 +21,62 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
-    <img src="https://img.shields.io/badge/Discord%20Bot-source-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord bot source">
-  </a>
   <a href="https://github.com/DragonsHosting">
-    <img src="https://img.shields.io/badge/GitHub-DragonsHosting-181717?style=for-the-badge&logo=github" alt="GitHub organization">
+    <img src="https://img.shields.io/badge/GitHub-DragonsHosting-181717?style=for-the-badge&logo=github" alt="DragonsHosting GitHub">
   </a>
   <a href="mailto:hostingdragons@gmail.com">
-    <img src="https://img.shields.io/badge/Contact-email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email DragonsHosting">
+    <img src="https://img.shields.io/badge/Contact-hostingdragons%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact DragonsHosting">
   </a>
 </p>
 
 ---
 
-## 🚀 Over DragonsHosting
+## 🐉 Over DragonsHosting
 
-**DragonsHosting** bouwt en beheert hosting-oplossingen voor gaming communities. De focus ligt op betrouwbare serverhosting, Discord automation, support tooling en beheerpanelen die praktisch inzetbaar zijn voor community servers.
+**DragonsHosting** bouwt en beheert hosting-oplossingen voor gaming communities. We richten ons op stabiele servers, duidelijke supportflows, Discord automation en praktische tools voor Minecraft, FiveM en andere game-server omgevingen.
 
-## 📦 Projecten
+## ⚙️ Wat DragonsHosting levert
 
-| Project | Type | Status |
-| --- | --- | --- |
-| [dragonshosting-bot-fix](https://github.com/DragonsHosting/dragonshosting-bot-fix) | Discord support/security bot | Actief |
-| [dragonshosting-hide-and-seek](https://github.com/DragonsHosting/dragonshosting-hide-and-seek) | Minecraft plugin | Beschikbaar |
-| [dragonshosting-lobby-bridge](https://github.com/DragonsHosting/dragonshosting-lobby-bridge) | Minecraft lobby bridge | Beschikbaar |
-| [dragonshosting-hide-disguise-names](https://github.com/DragonsHosting/dragonshosting-hide-disguise-names) | Minecraft utility plugin | Beschikbaar |
-
-## 🧰 Waar we aan werken
-
+- Game-server hosting en serverbeheer
 - Discord bots voor tickets, moderation, security en transcript logging
-- Minecraft server plugins en community tooling
-- FiveM/game-server configuratie en deployment
-- Hosting automation, backups en panel-integraties
+- Minecraft plugins en server utilities
+- FiveM server setup, resources, startup fixes en join optimalisatie
+- Backups, monitoring en hosting automation
+- Community tooling voor supportteams en spelers
 
-## 🔗 Snelle links
+## 📦 DragonsHosting projecten
 
-| Feather Panel | GitHub | Contact |
-| :---: | :---: | :---: |
-| [feather.dragonshosting.nl](https://feather.dragonshosting.nl) | [github.com/DragonsHosting](https://github.com/DragonsHosting) | [hostingdragons@gmail.com](mailto:hostingdragons@gmail.com) |
+| Project | Doel | Status |
+| --- | --- | --- |
+| [dragonshosting-bot-fix](https://github.com/DragonsHosting/dragonshosting-bot-fix) | Discord support, security, tickets en transcripts | Actief |
+| [dragonshosting-hide-and-seek](https://github.com/DragonsHosting/dragonshosting-hide-and-seek) | Minecraft Hide & Seek plugin | Actief |
+| [dragonshosting-lobby-bridge](https://github.com/DragonsHosting/dragonshosting-lobby-bridge) | Minecraft lobby bridge utility | Actief |
+| [dragonshosting-hide-disguise-names](https://github.com/DragonsHosting/dragonshosting-hide-disguise-names) | Minecraft disguise/name utility | Actief |
 
-## 📊 GitHub status
+## 🧰 Tech stack
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-automation-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Node.js-discord%20bots-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Java-minecraft%20plugins-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Linux-hosting-333333?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+  <img src="https://img.shields.io/badge/Docker-deployment-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+</p>
+
+## 🔗 Links
+
+| GitHub | Contact |
+| :---: | :---: |
+| [github.com/DragonsHosting](https://github.com/DragonsHosting) | [hostingdragons@gmail.com](mailto:hostingdragons@gmail.com) |
+
+## 📊 Uitgelicht project
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DragonsHosting&repo=dragonshosting-bot-fix&theme=github_dark&hide_border=true" alt="Pinned repository card for dragonshosting-bot-fix">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DragonsHosting&repo=dragonshosting-bot-fix&theme=github_dark&hide_border=true" alt="DragonsHosting bot repository card">
 </p>
 
 ---
 
 <p align="center">
-  <strong>Built for gaming communities by DragonsHosting.</strong>
+  <strong>DragonsHosting — built for gaming communities.</strong>
 </p>
