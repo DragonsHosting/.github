@@ -73,6 +73,8 @@
 | Project | Doel | Live status |
 | --- | --- | --- |
 | [dragonshosting-bot-fix](https://github.com/DragonsHosting/dragonshosting-bot-fix) | Discord support, security, tickets en transcripts | ![Last commit](https://img.shields.io/github/last-commit/DragonsHosting/dragonshosting-bot-fix?label=updated) |
+| [dragonshosting-bot-backup](https://github.com/DragonsHosting/dragonshosting-bot-backup) | Veilige backup van de DragonsHosting Discord bot met setup template | ![Last commit](https://img.shields.io/github/last-commit/DragonsHosting/dragonshosting-bot-backup?label=updated) |
+| [dragonshosting-community-bot](https://github.com/DragonsHosting/dragonshosting-community-bot) | DragonsHosting community bot backup, hernoemd en opgeschoond met templates | ![Last commit](https://img.shields.io/github/last-commit/DragonsHosting/dragonshosting-community-bot?label=updated) |
 | [dragonshosting-hide-and-seek](https://github.com/DragonsHosting/dragonshosting-hide-and-seek) | Minecraft Hide & Seek plugin | ![Repo](https://img.shields.io/badge/status-active-32cd32) |
 | [dragonshosting-lobby-bridge](https://github.com/DragonsHosting/dragonshosting-lobby-bridge) | Minecraft lobby bridge utility | ![Repo](https://img.shields.io/badge/status-active-32cd32) |
 | [dragonshosting-hide-disguise-names](https://github.com/DragonsHosting/dragonshosting-hide-disguise-names) | Minecraft disguise/name utility | ![Repo](https://img.shields.io/badge/status-active-32cd32) |
@@ -91,6 +93,7 @@
 
 <p>
   <img src="https://img.shields.io/github/languages/top/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=BOT%20TOP" alt="Bot top language">
+  <img src="https://img.shields.io/github/languages/top/DragonsHosting/dragonshosting-community-bot?style=for-the-badge&label=COMMUNITY%20BOT" alt="Community bot top language">
   <img src="https://img.shields.io/github/languages/top/DragonsHosting/dragonshosting-hide-and-seek?style=for-the-badge&label=PLUGIN%20TOP" alt="Plugin top language">
   <img src="https://img.shields.io/github/languages/count/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=BOT%20LANGUAGES" alt="Bot language count">
 </p>
