@@ -87,6 +87,22 @@
   <img src="https://img.shields.io/badge/Docker-deployment-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 </p>
 
+## Live languages
+
+<p>
+  <img src="https://img.shields.io/github/languages/top/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=BOT%20TOP" alt="Bot top language">
+  <img src="https://img.shields.io/github/languages/top/DragonsHosting/dragonshosting-hide-and-seek?style=for-the-badge&label=PLUGIN%20TOP" alt="Plugin top language">
+  <img src="https://img.shields.io/github/languages/count/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=BOT%20LANGUAGES" alt="Bot language count">
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-Discord%20Bots-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Java-Minecraft%20Plugins-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/HTML-Dashboards-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-UI%20Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/PowerShell-Tools-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell">
+</p>
+
 ## Links
 
 | GitHub | Contact |
@@ -96,7 +112,19 @@
 ## Uitgelicht project
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DragonsHosting&repo=dragonshosting-bot-fix&theme=github_dark&hide_border=true" alt="DragonsHosting bot repository card">
+  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
+    <img src="https://img.shields.io/badge/PROJECT-dragonshosting--bot--fix-5865F2?style=for-the-badge&logo=github" alt="dragonshosting-bot-fix">
+  </a>
+  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
+    <img src="https://img.shields.io/github/languages/top/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=LANGUAGE" alt="Project language">
+  </a>
+  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
+    <img src="https://img.shields.io/github/repo-size/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=SIZE" alt="Repository size">
+  </a>
+</p>
+
+<p align="center">
+  Discord support, security, tickets en transcript tooling voor DragonsHosting communities.
 </p>
 
 ---
