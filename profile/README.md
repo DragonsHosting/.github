@@ -9,48 +9,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
-    <img src="https://img.shields.io/badge/DRAGONSHOSTING-BOT-32cd32?style=for-the-badge&label=STATUS&logo=discord&logoColor=white" alt="DragonsHosting bot status">
-  </a>
-  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
-    <img src="https://img.shields.io/github/license/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=LICENSE" alt="License">
-  </a>
-  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
-    <img src="https://img.shields.io/github/v/release/DragonsHosting/dragonshosting-bot-fix?include_prereleases&style=for-the-badge&label=RELEASE&color=orange" alt="Latest release">
-  </a>
+  <a href="https://dragonshosting.nl/"><img src="./assets/badges/hosting.svg" alt="DragonsHosting hosting"></a>
+  <a href="https://github.com/DragonsHosting"><img src="./assets/badges/discord.svg" alt="Discord bots"></a>
+  <a href="https://github.com/DragonsHosting/dragonshosting-bot-template-stats"><img src="./assets/badges/private.svg" alt="Bottemplates: privé"></a>
+  <a href="https://github.com/DragonsHosting/dragonshosting-bot-template-stats"><img src="./assets/badges/stats.svg" alt="Openbare downloadstatistieken"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix/stargazers">
-    <img src="https://img.shields.io/github/stars/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=STARS&color=yellow" alt="GitHub stars">
-  </a>
-  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix/forks">
-    <img src="https://img.shields.io/github/forks/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=FORKS&color=brightgreen" alt="GitHub forks">
-  </a>
-  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix/issues">
-    <img src="https://img.shields.io/github/issues/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=ISSUES&color=red" alt="GitHub issues">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
-    <img src="https://img.shields.io/github/last-commit/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=LAST%20COMMIT&color=purple" alt="Last commit">
-  </a>
-  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
-    <img src="https://img.shields.io/github/languages/top/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=TOP%20LANGUAGE" alt="Top language">
-  </a>
-  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
-    <img src="https://img.shields.io/github/languages/count/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=LANGUAGES" alt="Language count">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/DragonsHosting">
-    <img src="https://img.shields.io/badge/GITHUB-DragonsHosting-181717?style=for-the-badge&logo=github" alt="DragonsHosting GitHub">
-  </a>
-  <a href="mailto:hostingdragons@gmail.com">
-    <img src="https://img.shields.io/badge/CONTACT-hostingdragons%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact DragonsHosting">
-  </a>
+  <a href="https://github.com/DragonsHosting"><img src="./assets/badges/github.svg" alt="DragonsHosting GitHub"></a>
+  <a href="mailto:hostingdragons@gmail.com"><img src="./assets/badges/contact.svg" alt="Contact DragonsHosting"></a>
 </p>
 
 ---
@@ -70,41 +37,31 @@
 
 ## DragonsHosting projecten
 
-| Project | Doel | Live status |
+| Project | Doel | GitHub |
 | --- | --- | --- |
-| [dragonshosting-bot-fix](https://github.com/DragonsHosting/dragonshosting-bot-fix) | Discord support, security, tickets en transcripts | ![Last commit](https://img.shields.io/github/last-commit/DragonsHosting/dragonshosting-bot-fix?label=updated) |
-| [dragonshosting-bot-backup](https://github.com/DragonsHosting/dragonshosting-bot-backup) | Veilige backup van de DragonsHosting Discord bot met setup template | ![Last commit](https://img.shields.io/github/last-commit/DragonsHosting/dragonshosting-bot-backup?label=updated) |
-| [dragonshosting-community-bot](https://github.com/DragonsHosting/dragonshosting-community-bot) | DragonsHosting community bot backup, hernoemd en opgeschoond met templates | ![Last commit](https://img.shields.io/github/last-commit/DragonsHosting/dragonshosting-community-bot?label=updated) |
-| [dragonshosting-hide-and-seek](https://github.com/DragonsHosting/dragonshosting-hide-and-seek) | Minecraft Hide & Seek plugin | ![Repo](https://img.shields.io/badge/status-active-32cd32) |
-| [dragonshosting-lobby-bridge](https://github.com/DragonsHosting/dragonshosting-lobby-bridge) | Minecraft lobby bridge utility | ![Repo](https://img.shields.io/badge/status-active-32cd32) |
-| [dragonshosting-hide-disguise-names](https://github.com/DragonsHosting/dragonshosting-hide-disguise-names) | Minecraft disguise/name utility | ![Repo](https://img.shields.io/badge/status-active-32cd32) |
+| [dragonshosting-bot-fix](https://github.com/DragonsHosting/dragonshosting-bot-fix) | Discord support, security, tickets en transcripts | ![Privé](./assets/badges/private.svg) |
+| [dragonshosting-bot-backup](https://github.com/DragonsHosting/dragonshosting-bot-backup) | Veilige backup van de DragonsHosting Discord bot met setup template | [Commits](https://github.com/DragonsHosting/dragonshosting-bot-backup/commits) |
+| [dragonshosting-community-bot](https://github.com/DragonsHosting/dragonshosting-community-bot) | DragonsHosting community bot backup, hernoemd en opgeschoond met templates | [Commits](https://github.com/DragonsHosting/dragonshosting-community-bot/commits) |
+| [dragonshosting-hide-and-seek](https://github.com/DragonsHosting/dragonshosting-hide-and-seek) | Minecraft Hide & Seek plugin | ![Openbaar](./assets/badges/public.svg) |
+| [dragonshosting-lobby-bridge](https://github.com/DragonsHosting/dragonshosting-lobby-bridge) | Minecraft lobby bridge utility | ![Openbaar](./assets/badges/public.svg) |
+| [dragonshosting-hide-disguise-names](https://github.com/DragonsHosting/dragonshosting-hide-disguise-names) | Minecraft disguise/name utility | ![Openbaar](./assets/badges/public.svg) |
+
+| [Bottemplate-statistieken](https://github.com/DragonsHosting/dragonshosting-bot-template-stats) | Openbare downloadtotalen van de Support- en Music-templates (broncode privé) | ![Openbaar](./assets/badges/public.svg) |
 
 ## Tech stack
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-automation-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Node.js-discord%20bots-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Java-minecraft%20plugins-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Linux-hosting-333333?style=flat-square&logo=linux&logoColor=white" alt="Linux">
-  <img src="https://img.shields.io/badge/Docker-deployment-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="./assets/badges/javascript.svg" alt="JavaScript">
+  <img src="./assets/badges/node.svg" alt="Node.js">
+  <img src="./assets/badges/java.svg" alt="Java">
+  <img src="./assets/badges/linux.svg" alt="Linux">
+  <img src="./assets/badges/docker.svg" alt="Docker">
+  <img src="./assets/badges/html.svg" alt="HTML">
+  <img src="./assets/badges/css.svg" alt="CSS">
+  <img src="./assets/badges/powershell.svg" alt="PowerShell">
 </p>
 
-## Live languages
-
-<p>
-  <img src="https://img.shields.io/github/languages/top/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=BOT%20TOP" alt="Bot top language">
-  <img src="https://img.shields.io/github/languages/top/DragonsHosting/dragonshosting-community-bot?style=for-the-badge&label=COMMUNITY%20BOT" alt="Community bot top language">
-  <img src="https://img.shields.io/github/languages/top/DragonsHosting/dragonshosting-hide-and-seek?style=for-the-badge&label=PLUGIN%20TOP" alt="Plugin top language">
-  <img src="https://img.shields.io/github/languages/count/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=BOT%20LANGUAGES" alt="Bot language count">
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-Discord%20Bots-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Java-Minecraft%20Plugins-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/HTML-Dashboards-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS-UI%20Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/PowerShell-Tools-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell">
-</p>
+De actuele talen, commits, sterren en andere openbare repositorygegevens zijn rechtstreeks te bekijken via de projectlinks op GitHub. De privé-repositories publiceren geen private GitHub-metrieken.
 
 ## Links
 
@@ -115,15 +72,8 @@
 ## Uitgelicht project
 
 <p align="center">
-  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
-    <img src="https://img.shields.io/badge/PROJECT-dragonshosting--bot--fix-5865F2?style=for-the-badge&logo=github" alt="dragonshosting-bot-fix">
-  </a>
-  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
-    <img src="https://img.shields.io/github/languages/top/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=LANGUAGE" alt="Project language">
-  </a>
-  <a href="https://github.com/DragonsHosting/dragonshosting-bot-fix">
-    <img src="https://img.shields.io/github/repo-size/DragonsHosting/dragonshosting-bot-fix?style=for-the-badge&label=SIZE" alt="Repository size">
-  </a>
+  <a href="https://github.com/DragonsHosting/dragonshosting-bot-template-stats"><img src="./assets/badges/discord.svg" alt="DragonsHosting Discord"></a>
+  <a href="https://github.com/DragonsHosting/dragonshosting-bot-template-stats"><img src="./assets/badges/stats.svg" alt="Downloadstatistieken"></a>
 </p>
 
 <p align="center">
