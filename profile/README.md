@@ -37,37 +37,30 @@
 
 ## Zelfgebouwde Discord-bots
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ DragonsHosting Support — v2.0.0</h3>
-      <p>Een multifunctionele community- en supportbot.</p>
-      <ul>
-        <li>Supporttickets, claimen, overdragen en sluiten</li>
-        <li>Beveiligde tickettranscripts en archivering</li>
-        <li>Gedetailleerde Discord-logs met voor- en na-informatie</li>
-        <li>Moderatie, staffrollen en toegangscontrole</li>
-        <li>Welkomstberichten, uitnodigingen en kanaalstatistieken</li>
-        <li>Giveaways, suggesties en automatische reacties</li>
-        <li>Back-ups en beheerfuncties</li>
-        <li>Radiopanel met zenderkeuze en trackinformatie wanneer beschikbaar</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎵 DragonsHosting Music — v1.0.0</h3>
-      <p>Een aparte muziekbot voor een eigen, geautoriseerde muziekbibliotheek.</p>
-      <ul>
-        <li>Een eigen muziekpanel en voice channel</li>
-        <li>Titel, artiest, speelduur en voortgang</li>
-        <li>Automatisch afspelen van de volledige bibliotheek</li>
-        <li>Doorlopende afspeellijst, zoeken en shuffle</li>
-        <li>Pauzeren, hervatten, overslaan en volumeregeling</li>
-        <li>Automatische vernieuwing van de muziekbibliotheek</li>
-        <li>Gescheiden van het radiopanel</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+### 🛡️ DragonsHosting Support — v2.0.0
+
+Een multifunctionele community- en supportbot.
+
+- Supporttickets, claimen, overdragen en sluiten
+- Beveiligde tickettranscripts en archivering
+- Gedetailleerde Discord-logs met voor- en na-informatie
+- Moderatie, staffrollen en toegangscontrole
+- Welkomstberichten, uitnodigingen en kanaalstatistieken
+- Giveaways, suggesties en automatische reacties
+- Back-ups en beheerfuncties
+- Radiopanel met zenderkeuze en trackinformatie wanneer beschikbaar
+
+### 🎵 DragonsHosting Music — v1.0.0
+
+Een aparte muziekbot voor een eigen, geautoriseerde muziekbibliotheek.
+
+- Eigen muziekpanel en voice channel
+- Titel, artiest, speelduur en voortgang
+- Automatisch afspelen van de volledige bibliotheek
+- Doorlopende afspeellijst, zoeken en shuffle
+- Pauzeren, hervatten, overslaan en volumeregeling
+- Automatische vernieuwing van de muziekbibliotheek
+- Gescheiden van het radiopanel
 
 **Broncode en downloads:** de eigen bronrepositories blijven privé. Herbruikbare templates worden uitsluitend via een DragonsHosting-account aangeboden zodra de accountdownloadfunctie volledig is geverifieerd. De templates bevatten geen live configuraties, klantgegevens of muziekbestanden.
 
