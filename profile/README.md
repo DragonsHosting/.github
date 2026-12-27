@@ -72,7 +72,7 @@ Een aparte muziekbot voor een eigen, geautoriseerde muziekbibliotheek.
 | --- | --- | --- |
 | [dragonshosting-bot-fix](https://github.com/DragonsHosting/dragonshosting-bot-fix) | Discord support, security, tickets en transcripts | ![Privé](./assets/badges/private.svg) |
 | [dragonshosting-bot-backup](https://github.com/DragonsHosting/dragonshosting-bot-backup) | Veilige backup van de DragonsHosting Discord bot met setup template | [Commits](https://github.com/DragonsHosting/dragonshosting-bot-backup/commits) |
-| [dragonshosting-community-bot](https://github.com/DragonsHosting/dragonshosting-community-bot) | DragonsHosting community bot backup, hernoemd en opgeschoond met templates | [Commits](https://github.com/DragonsHosting/dragonshosting-community-bot/commits) |
+| [dragonshosting-community-bot](https://github.com/DragonsHosting/dragonshosting-community-bot) | Historisch archief van de community-bot | ![Privé](./assets/badges/private.svg) |
 | [dragonshosting-hide-and-seek](https://github.com/DragonsHosting/dragonshosting-hide-and-seek) | Minecraft Hide & Seek plugin | ![Openbaar](./assets/badges/public.svg) |
 | [dragonshosting-lobby-bridge](https://github.com/DragonsHosting/dragonshosting-lobby-bridge) | Minecraft lobby bridge utility | ![Openbaar](./assets/badges/public.svg) |
 | [dragonshosting-hide-disguise-names](https://github.com/DragonsHosting/dragonshosting-hide-disguise-names) | Minecraft disguise/name utility | ![Openbaar](./assets/badges/public.svg) |
