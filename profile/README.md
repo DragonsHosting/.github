@@ -45,7 +45,6 @@
 | [dragonshosting-hide-and-seek](https://github.com/DragonsHosting/dragonshosting-hide-and-seek) | Minecraft Hide & Seek plugin | ![Openbaar](./assets/badges/public.svg) |
 | [dragonshosting-lobby-bridge](https://github.com/DragonsHosting/dragonshosting-lobby-bridge) | Minecraft lobby bridge utility | ![Openbaar](./assets/badges/public.svg) |
 | [dragonshosting-hide-disguise-names](https://github.com/DragonsHosting/dragonshosting-hide-disguise-names) | Minecraft disguise/name utility | ![Openbaar](./assets/badges/public.svg) |
-
 | [Bottemplate-statistieken](https://github.com/DragonsHosting/dragonshosting-bot-template-stats) | Openbare downloadtotalen van de Support- en Music-templates (broncode privé) | ![Openbaar](./assets/badges/public.svg) |
 
 ## Tech stack
