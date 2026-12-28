@@ -64,7 +64,7 @@ Een aparte muziekbot voor een eigen, geautoriseerde muziekbibliotheek.
 
 **Broncode en downloads:** de eigen bronrepositories blijven privé. Herbruikbare templates zijn beschikbaar via het [DragonsHosting-accountportaal](https://dragonshosting.nl/dashboard/dragonstemplates), uitsluitend voor ingelogde, geverifieerde accounts. De templates bevatten geen live configuraties, klantgegevens of muziekbestanden.
 
-[📊 Bekijk de openbare downloadstatistieken](https://github.com/DragonsHosting/dragonshosting-bot-template-stats) · [🌐 DragonsHosting](https://dragonshosting.nl/)
+[📊 Live downloaddashboard](https://dragonshosting.github.io/dragonshosting-bot-template-stats/) · [GitHub-statistieken](https://github.com/DragonsHosting/dragonshosting-bot-template-stats) · [🌐 DragonsHosting](https://dragonshosting.nl/)
 
 ## DragonsHosting projecten
 
