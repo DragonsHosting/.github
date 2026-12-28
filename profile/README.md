@@ -62,7 +62,7 @@ Een aparte muziekbot voor een eigen, geautoriseerde muziekbibliotheek.
 - Automatische vernieuwing van de muziekbibliotheek
 - Gescheiden van het radiopanel
 
-**Broncode en downloads:** de eigen bronrepositories blijven privé. Herbruikbare templates worden uitsluitend via een DragonsHosting-account aangeboden zodra de accountdownloadfunctie volledig is geverifieerd. De templates bevatten geen live configuraties, klantgegevens of muziekbestanden.
+**Broncode en downloads:** de eigen bronrepositories blijven privé. Herbruikbare templates zijn beschikbaar via het [DragonsHosting-accountportaal](https://dragonshosting.nl/dashboard/dragonstemplates), uitsluitend voor ingelogde, geverifieerde accounts. De templates bevatten geen live configuraties, klantgegevens of muziekbestanden.
 
 [📊 Bekijk de openbare downloadstatistieken](https://github.com/DragonsHosting/dragonshosting-bot-template-stats) · [🌐 DragonsHosting](https://dragonshosting.nl/)
 
